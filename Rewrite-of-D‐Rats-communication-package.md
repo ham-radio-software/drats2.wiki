@@ -13,3 +13,9 @@ The goals of this rewrite are:
 * Native Microsoft Windows support since most users are running Microsoft Users.
 * Remove dependency on GTK+, allow alternate GUI apis.
 * Improve documentation and testing of the d-rats internals
+
+There appear to be 3 alternatives to GTK+ for Windows users.  Tkinter, WxPython, or Kivy.
+
+The WxPython and Kivy appear to require modules to be installed from PyPI.   Kivy appears to have less support but may allow building android and IOS packages.
+
+The new structure will be multiple PIP installed python packages that will be compatible with Pypi and I plan to try to get the py2exe to build a Windows executable.
