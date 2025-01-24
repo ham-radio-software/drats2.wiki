@@ -24,12 +24,5 @@ The new structure will be multiple PIP installed python packages that will be co
 
 Community support is very welcome.  In order to update the these WIKI pages, you just need to request to join the ham-radio-software project with your github account.
 
-The child article for this wiki will need to have a numeric prefix so that they are listed in the desired order.  Multiple articles of equal importance
-can share the same numeric prefix.
 
-If needed we can renumber the prefixes or make other changes if it makes things easier for the readers.
-
-00000 - 00099 Are for assisting with installation and use of D-Rats2
-00100 - 00199 Are for documenting information on the structure of the projects
-00200 - 00299 Are for documenting development setups
 
