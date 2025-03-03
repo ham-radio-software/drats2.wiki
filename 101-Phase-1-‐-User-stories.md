@@ -9,7 +9,7 @@ As a user of the drats2 during emergency comms, I expect to:
    - editing via gui
    - configure callsign, QTH 
    - be able to configure multiple ratflectors - selecting one (or more) to use
-   - be able to configure multiple serial connection to a d-star radio
+   - be able to configure multiple serial connections to a d-star radio
    
 - be able to "go-online" / "go-offline"
 - be able to see a list of all users connected
